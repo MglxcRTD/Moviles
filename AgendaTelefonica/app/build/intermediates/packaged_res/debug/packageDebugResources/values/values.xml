@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="borde_foto">#D5D8DC</color>
+    <color name="color_eliminar">#C0392B</color>
+    <color name="color_primario">#3F7CAC</color>
+    <color name="color_primario_oscuro">#2C5F8A</color>
+    <color name="color_secundario">#5BA08C</color>
+    <color name="fondo_card">#FFFFFF</color>
+    <color name="fondo_etiqueta">#E8F0FE</color>
+    <color name="fondo_principal">#F5F6F8</color>
+    <color name="fondo_search">#ECEEF2</color>
+    <color name="grupo_amigos">#2ECC71</color>
+    <color name="grupo_estudios">#9B59B6</color>
+    <color name="grupo_familia">#E67E22</color>
+    <color name="grupo_general">#95A5A6</color>
+    <color name="grupo_trabajo">#3498DB</color>
+    <color name="texto_principal">#1E2A3A</color>
+    <color name="texto_secundario">#7A8A9E</color>
+    <string name="app_name">Agenda Telefónica</string>
+    <style name="Theme.AgendaTelefonica" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primario</item>
+        <item name="colorPrimaryDark">@color/color_primario_oscuro</item>
+        <item name="colorAccent">@color/color_secundario</item>
+        <item name="android:statusBarColor">@color/color_primario_oscuro</item>
+        <item name="android:windowBackground">@color/fondo_principal</item>
+    </style>
+</resources>

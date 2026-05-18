@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AgendaTelefonica" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primario</item>
+        <item name="colorPrimaryDark">@color/color_primario_oscuro</item>
+        <item name="colorAccent">@color/color_secundario</item>
+        <item name="android:statusBarColor">@color/color_primario_oscuro</item>
+        <item name="android:windowBackground">@color/fondo_principal</item>
+    </style>
+</resources>
